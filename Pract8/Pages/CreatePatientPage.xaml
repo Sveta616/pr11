@@ -1,0 +1,42 @@
+﻿<Page x:Class="Pract8.Pages.CreatePatient"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Pract8.Pages"
+      xmlns:validation="clr-namespace:Pract8.Rules"
+      mc:Ignorable="d" d:DesignWidth="800"
+      Title="CreatePatient" Background="{DynamicResource WindowBackground}" Height="530">
+
+    <Grid Background="{DynamicResource WindowBackground}" Style="{StaticResource PageGrid}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="350"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Создание пациента" Style="{StaticResource TitleText}"/>
+
+        <StackPanel Grid.Row="1" Style="{StaticResource FormPanel}">
+            <TextBlock Text="Фамилия" Style="{StaticResource LabelText}"/>
+            <TextBox x:Name="LastNameTextBox" Style="{StaticResource MaterialOutlinedTextBox}"/>
+
+            <TextBlock Text="Имя" Style="{StaticResource LabelText}"/>
+            <TextBox x:Name="NameTextBox" Style="{StaticResource MaterialOutlinedTextBox}"/>
+
+            <TextBlock Text="Отчество" Style="{StaticResource LabelText}"/>
+            <TextBox x:Name="MiddleNameTextBox" Style="{StaticResource MaterialOutlinedTextBox}"/>
+
+            <TextBlock Text="Номер телефона" Style="{StaticResource LabelText}"/>
+            <TextBox x:Name="PhoneTextBox" Style="{StaticResource MaterialOutlinedTextBox}"/>
+
+            <TextBlock Text="Дата рождения" Style="{StaticResource LabelText}"/>
+            <DatePicker x:Name="BirthdayDatePicker" Style="{StaticResource MaterialOutlinedDatePicker}"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Style="{StaticResource ButtonPanel}">
+            <Button Content="Создать" Click="Create_Click" Style="{StaticResource MaterialPrimaryButton}"/>
+            <Button Content="Отмена" Click="CancelBut_Click" Style="{StaticResource MaterialDangerButton}"/>
+        </StackPanel>
+    </Grid>
+</Page>
